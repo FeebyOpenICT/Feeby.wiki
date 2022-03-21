@@ -31,7 +31,7 @@
 11. Systeem haalt gebruiker op uit de database aan de hand van JWT-token canvas_id
 12. Systeem checkt of gebruiker gedeactiveerd is
     1. Systeem stuurt 403 foutmelding dat gebruiker gedeactiveerd is
-    2. Systeem gaat door met stap 1
+    2. Systeem gaat door met stap 13
 13. Systeem geeft huidige gebruiker door aan de call en gaat door met de call
 
  
