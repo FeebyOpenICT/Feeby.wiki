@@ -1,14 +1,12 @@
-**Id.** : 1
+**Id.**: 1
 
-**Naam** : Inloggen op de tool
+**Naam**: Inloggen op de tool
 
-**Actoren** : Gebruikers
+**Actoren**: Gebruikers
 
-**Beschrijving** :
+**Beschrijving**: De gebruiker klikt op de Feeby link binnen canvas en gaat door de login flow tot de homepagina.
 
-De gebruiker klikt op de Feeby link binnen canvas en gaat door de login flow tot de homepagina.
-
-**Preconditie** : Gebruiker is ingelogd op canvas en de Feeby LTI-tool is geïnstalleerd binnen de canvas cursus
+**Preconditie**: Gebruiker is ingelogd op canvas en de Feeby LTI-tool is geïnstalleerd binnen de canvas cursus
 
 1. De gebruiker klikt op Feeby
 2. Canvas stuurt een LTI launch request naar systeem
