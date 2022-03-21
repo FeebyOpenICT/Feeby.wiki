@@ -18,20 +18,20 @@
     2. Systeem gaat verder met stap 5
 5. Systeem checkt gebruikers rollen in JWT-token tegen call's toegestane rollen
 6. Als geen rollen van de JWT-token in de toegestane rollen terug te vinden zijn
-   1. Systeem stuurt 403 foutmelding naar gebruiker
-   2. Systeem gaat door naar stap 7
+    1. Systeem stuurt 403 foutmelding naar gebruiker
+    2. Systeem gaat door naar stap 7
 7. Systeem gebruikt access token van JWT-token om request naar canvas /api/v1/users/self te maken
 8. Als request foutmelding geeft
-   1. Systeem stuurt foutmelding van canvas door naar de gebruiker
-   2. Systeem gaat door met stap 9
+    1. Systeem stuurt foutmelding van canvas door naar de gebruiker
+    2. Systeem gaat door met stap 9
 9. Systeem vergelijkt JWT-token canvas_id met ontvangen user data id
 10. Als id's niet overeenkomen
-   1. Systeem stuurt 401 foutmelding naar gebruiker
-   2. Systeem gaat door met stap 11
+    1. Systeem stuurt 401 foutmelding naar gebruiker
+    2. Systeem gaat door met stap 11
 11. Systeem haalt gebruiker op uit de database aan de hand van JWT-token canvas_id
 12. Systeem checkt of gebruiker gedeactiveerd is
-   1. Systeem stuurt 403 foutmelding dat gebruiker gedeactiveerd is
-   2. Systeem gaat door met stap 1
+    1. Systeem stuurt 403 foutmelding dat gebruiker gedeactiveerd is
+    2. Systeem gaat door met stap 1
 13. Systeem geeft huidige gebruiker door aan de call en gaat door met de call
 
  
