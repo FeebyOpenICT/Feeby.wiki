@@ -23,5 +23,15 @@ Na al deze eisen langs te lopen en bekende talen en frameworks uit te zoeken ben
 
 Java viel bij mij er al snel af, mede omdat ik de taal nog niet kan en niet de tijd/ zin had om de taal te leren. De keuze bleef dus uiteindelijk bij een van de Python frameworks. 
 
-FastAPI wordt bij [Microsoft](https://github.com/tiangolo/fastapi/pull/26) en bij [Netflix](https://netflixtechblog.com/introducing-dispatch-da4b8a2a8072) gebruikt. Verder biedt het ook een zeer [snel](https://fastapi.tiangolo.com/benchmarks/) framework. FastAPI biedt ook een heleboel extra dingen zoals auto validatie van body, auto docs met openapi en geweldige documentatie.
+Ik heb uiteindelijk de volgende resources gebruikt om een keuze te maken tussen de frameworks:
+
+* [https://analyticsindiamag.com/django-vs-flask-vs-fastapi-a-comparative-guide-to-python-web-frameworks/](https://analyticsindiamag.com/django-vs-flask-vs-fastapi-a-comparative-guide-to-python-web-frameworks/)
+* [https://www.section.io/engineering-education/choosing-between-django-flask-and-fastapi/](https://www.section.io/engineering-education/choosing-between-django-flask-and-fastapi/)
+* [https://learn.vonage.com/blog/2021/08/10/the-ultimate-face-off-flask-vs-fastapi/](https://learn.vonage.com/blog/2021/08/10/the-ultimate-face-off-flask-vs-fastapi/)
+* [https://www.quora.com/Is-FastAPI-competitor-of-Django-or-more-of-Flask-Will-it-become-the-most-preferred-python-framework-and-overtake-Django-also-Will-FastAPI-stop-the-switching-of-companies-from-python-to-Go-lang](https://www.quora.com/Is-FastAPI-competitor-of-Django-or-more-of-Flask-Will-it-become-the-most-preferred-python-framework-and-overtake-Django-also-Will-FastAPI-stop-the-switching-of-companies-from-python-to-Go-lang)
+
+
+FastAPI wordt bij [Microsoft](https://github.com/tiangolo/fastapi/pull/26) en bij [Netflix](https://netflixtechblog.com/introducing-dispatch-da4b8a2a8072) gebruikt. Verder biedt het ook een zeer [snel](https://fastapi.tiangolo.com/benchmarks/) framework. FastAPI biedt ook een heleboel extra dingen zoals auto validation van json-body, auto docs met openapi en geweldige documentatie die gemakkelijk is voor een onervaren developer om mee te leren.
+
+Vandaar dat ik uiteindelijk heb gekozen voor FastAPI. Omdat wij onze frontend apart in NUXT gingen maken en wij een complexe backend gaan maken waar veel in gebeurt met onze postgres database. 
 
